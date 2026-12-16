@@ -324,12 +324,38 @@ details.more .scroll{border-radius:8px}
   .cal{grid-template-columns:92px minmax(0,1fr)}
   .heat th:first-child,.heat td:first-child{min-width:132px;white-space:normal;font-size:13px}
 }
+/*TRK:css*/
+.trk-item{margin:0 0 12px}
+.trk-item .trk-h{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-bottom:4px}
+.trk-item .trk-t{font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink2);margin-right:4px}
+.trk-item h4{margin:2px 0 6px;font-size:16.5px;line-height:1.45}
+.trk-item ul{margin:0 0 6px;padding-left:20px;color:var(--ink2);font-size:14.5px}
+.trk-item li{margin:2px 0}
+.trk-item .imp{margin:6px 0 4px;font-size:14.5px}
+.trk-item .srcs{font-size:12.5px;margin:4px 0 0}
+.trk-new{border-left:4px solid var(--up)}
+.trk-w{display:grid;grid-template-columns:118px 64px minmax(0,1fr);gap:2px 12px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline;font-size:14.5px}
+.trk-w:last-child{border-bottom:0}
+.trk-w .wt{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.trk-w .wn{display:block;font-size:13px;color:var(--ink3)}
+.trk-g h2 small,.trk-f h2 small{font-size:14px;font-weight:400;color:var(--ink3);margin-left:10px}
+@media(max-width:780px){
+  .mods{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .mods::-webkit-scrollbar{display:none}
+  .mod{flex:0 0 auto;padding:9px 12px}
+  .trk-w{grid-template-columns:100px minmax(0,1fr)}
+  .trk-w .wx{grid-column:1/-1}
+}
+/*TRK:css:end*/
 </style>
 </head>
 <body>
 
 <header class="top"><div class="wrap">
   <div class="mods" id="mods">
+<!--TRK:tab-->
+    <a class="mod" href="#track" data-go="trk">重要消息追踪<small>中美、美国数据、盘前指引</small></a>
+<!--TRK:tab:end-->
     <a class="mod on" href="#ad" data-go="ad">自动驾驶专题<small>消息、产业链、操作表</small></a>
     <a class="mod" href="#mainline" data-go="ml">全年主线<small>2026.12 – 2027.12 分阶段</small></a>
     <a class="mod" href="#hardtech" data-go="ht">硬科技<small>2026 复盘 + 2027 判断</small></a>
@@ -355,6 +381,13 @@ details.more .scroll{border-radius:8px}
     <p>分 8 段：每段炒了什么、为什么炒、中军和强势标的、怎么结束的</p>
     <div class="meta">整理日期：2026-12-11 收盘后　|　复盘区间 2026-01-01 到 12-11<br />涨跌幅来自公开报道，统计口径见页尾。这是对已发生行情的整理，不构成投资建议。</div>
   </div>
+<!--TRK:head-->
+  <div data-head="trk" hidden>
+    <h1>重要消息追踪</h1>
+    <p>中美元首会晤后续 · 美国数据和重要讲话 · 对 A 股的影响 · 盘前指引</p>
+    <div class="meta">最近更新：12/16 19:45（北京时间）　|　最新的消息排在最前面<br />这是对公开信息的整理和判断，不构成投资建议。</div>
+  </div>
+<!--TRK:head:end-->
 </div></header>
 
 <nav class="nav">
@@ -404,6 +437,16 @@ details.more .scroll{border-radius:8px}
     <a href="#y26-rules">5 五种炒法</a>
     <a href="#y26-notes">口径与来源</a>
   </div>
+<!--TRK:nav-->
+  <div class="wrap" data-nav="trk" hidden>
+    <a class="sw" href="#mainline" data-go="ml">全年主线 →</a>
+    <a class="sw" href="#hardtech" data-go="ht">硬科技 →</a>
+    <a href="#trk-guide">操作指引</a>
+    <a href="#trk-watch">待跟踪事件</a>
+    <a href="#trk-feed">消息流</a>
+    <a href="#trk-notes">口径</a>
+  </div>
+<!--TRK:nav:end-->
 </nav>
 
 <main>
@@ -1520,6 +1563,49 @@ details.more .scroll{border-radius:8px}
 </div></section>
 
 </div><!-- /2026 复盘 -->
+<!--TRK:module-->
+<div class="module" id="track" data-mod="trk" hidden>
+
+<section id="trk-guide" class="trk-g"><div class="wrap">
+  <h2>当前判断<small>更新于 12/16 19:45</small></h2>
+  <div class="oneline">中美方向偏缓和：中方通稿写了芯片合作，王毅说休战延期符合双方利益，但<b>正式的延期公告和期限还没有</b>。美股盘前反弹。对 12/17 的 A 股，偏正面的是<b>光模块和出口链</b>，国产算力题材有分化。盘前指引会在 <b>12/17 9:20 前</b>更新。</div>
+  <div class="grid kgrid"><div class="card k"><div class="n">中美</div><h4>延期的可能性大，但缺正式文件</h4><p>看 12/17 15:00 的商务部发布会和美方表态。白宫到现在没有发会谈纪要。</p></div><div class="card k"><div class="n">美国</div><h4>今晚看零售数据和贝森特</h4><p>21:30 公布 11 月零售销售；21:40 财政部长贝森特接受访谈，可能谈到休战延期和芯片。</p></div><div class="card k"><div class="n">A 股</div><h4>12/17 开盘前再定</h4><p>要结合隔夜美股收盘、特朗普 5:40 的讲话和集合竞价，9:20 前给出盘前指引。</p></div></div>
+  <p class="note">这是晚间的初步判断，以 12/17 盘前 9:20 的更新为准。</p>
+</div></section>
+
+<section id="trk-watch"><div class="wrap">
+  <h2>待跟踪事件</h2>
+  <p class="lead">时间都是北京时间。事件出来后，结果写进下面的消息流。</p>
+  <div class="card"><div class="trk-w"><span class="wt">12/16 21:30</span><span><span class="tag d-wait">待出</span></span><span class="wx">美国 11 月零售销售</span></div><div class="trk-w"><span class="wt">12/16 21:40</span><span><span class="tag d-wait">待出</span></span><span class="wx">美国财政部长贝森特访谈（迈阿密论坛）<span class="wn">关注休战延期、芯片出口、关税</span></span></div><div class="trk-w"><span class="wt">12/16 22:30</span><span><span class="tag d-wait">待出</span></span><span class="wx">美国国务卿鲁比奥访谈（同一论坛）<span class="wn">关注台湾问题的美方说法</span></span></div><div class="trk-w"><span class="wt">12/17 05:40</span><span><span class="tag d-wait">待出</span></span><span class="wx">特朗普连线论坛<span class="wn">目前日程上他最早的公开露面</span></span></div><div class="trk-w"><span class="wt">12/17 09:20</span><span><span class="tag d-wait">待出</span></span><span class="wx">A 股盘前指引</span></div><div class="trk-w"><span class="wt">12/17 15:00</span><span><span class="tag d-wait">待出</span></span><span class="wx">商务部例行发布会<span class="wn">最可能给出休战延期的中方正式说法</span></span></div><div class="trk-w"><span class="wt">12/17 晚</span><span><span class="tag d-wait">待出</span></span><span class="wx">英国央行、欧洲央行议息<span class="wn">市场预计都加息</span></span></div><div class="trk-w"><span class="wt">12/17 22:00</span><span><span class="tag d-wait">待出</span></span><span class="wx">美国商务部长卢特尼克参议院作证<span class="wn">主题是出口管制和对华芯片许可</span></span></div><div class="trk-w"><span class="wt">12/18 05:00</span><span><span class="tag d-wait">待出</span></span><span class="wx">美光财报，05:30 电话会<span class="wn">关系到存储板块</span></span></div><div class="trk-w"><span class="wt">2027/1/10</span><span><span class="tag d-wait">待出</span></span><span class="wx">中美贸易休战到期</span></div></div>
+</div></section>
+
+<section id="trk-feed" class="trk-f"><div class="wrap">
+  <h2>消息流<small>最新的在最前面</small></h2>
+  <article class="card trk-item trk-new"><div class="trk-h"><span class="trk-t">12/16 17:51</span><span class="tag d-up">利好</span><span class="tag t-os">美国</span></div><h4>美股盘前反弹，存储和光通信领涨</h4><ul><li>纳指期货涨约 1.1%，英伟达涨 1.7%。</li><li>美光涨 3.5%，SK 海力士涨 3.9%，闪迪涨 3.3%；光通信股涨 2% 到 3%。</li></ul><p class="imp"><b>对 A 股：</b>对光模块和存储方向偏正面，前提是美股收盘时还涨着。</p><p class="srcs">来源：<a href="https://feng.ifeng.com/c/8yuEsGSA8ME" target="_blank" rel="noopener">中新经纬</a><a href="https://www.nbd.com.cn/articles/2026-12-16/4679945.html" target="_blank" rel="noopener">每日经济新闻</a></p></article>
+  <article class="card trk-item"><div class="trk-h"><span class="trk-t">12/16 17:24</span><span class="tag d-up">利好</span><span class="tag t-x">中美</span></div><h4>王毅：晚宴成果比预想的多，休战延期符合双方利益</h4><ul><li>特朗普已就延期表态；美方延期、中方也延期，就能保持总体稳定。</li><li>芯片合作、飞机合作、经贸合作“都谈得很深入，达成了很多共识”。</li><li>目前只有凤凰卫视一家报道，新华社没有发稿。</li></ul><p class="imp"><b>对 A 股：</b>这是中方最接近确认延期的说法，但不是正式公告，也没有期限。</p><p class="srcs">来源：<a href="https://original.ifeng.com/c/8yuDlfwMWcu" target="_blank" rel="noopener">凤凰卫视</a></p></article>
+  <article class="card trk-item"><div class="trk-h"><span class="trk-t">12/16 15:40</span><span class="tag d-mid">中性</span><span class="tag t-x">中美</span></div><h4>外交部：休战是否延期，建议向主管部门询问</h4><ul><li>没有证实，也没有否认，指向商务部。</li></ul><p class="imp"><b>对 A 股：</b>正式说法看 12/17 15:00 的商务部发布会。</p><p class="srcs">来源：<a href="https://www.thepaper.cn/newsDetail_forward_34645291" target="_blank" rel="noopener">澎湃新闻</a></p></article>
+  <article class="card trk-item"><div class="trk-h"><span class="trk-t">12/16 15:05</span><span class="tag d-mid">中性</span><span class="tag t-cn">A股</span></div><h4>A 股收盘：创业板指涨 1.29%，沪指跌 0.15%</h4><ul><li>成交 1.40 万亿元，比前一天多 502 亿元；超过 3900 只个股下跌。</li><li>光模块、机器人领涨；华为算力分化，卡莱特涨停，常山北明、荣联科技跌停。</li></ul><p class="srcs">来源：<a href="https://www.cls.cn/subject/1103" target="_blank" rel="noopener">财联社盘面直播</a></p></article>
+  <article class="card trk-item"><div class="trk-h"><span class="trk-t">12/16 12:45</span><span class="tag d-up">利好</span><span class="tag t-x">中美</span></div><h4>彭博：白宫知情人士称休战延期的讨论是正面的</h4><ul><li>两人谈了稀土、农产品采购、芯片和新设的双边贸易理事会。</li><li>白宫没有发正式纪要。</li></ul><p class="srcs">来源：<a href="https://money.udn.com/money/story/5599/9943469" target="_blank" rel="noopener">经济日报转引彭博</a></p></article>
+  <article class="card trk-item"><div class="trk-h"><span class="trk-t">12/16 12:07</span><span class="tag d-up">利好</span><span class="tag t-x">中美</span></div><h4>新华社通稿：美国愿向中国出口更多芯片，双方同意芯片合作</h4><ul><li>特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动。</li><li>通稿没有提休战延期、关税、稀土和大豆。</li></ul><p class="imp"><b>对 A 股：</b>利好依赖英伟达芯片的算力硬件，比如光模块、服务器；对国产替代题材的情绪偏空。</p><p class="srcs">来源：<a href="https://www.news.cn/20261216/de00f7761fdd4122a1be013dbd7d8e01/c.html" target="_blank" rel="noopener">新华网</a></p></article>
+  <article class="card trk-item"><div class="trk-h"><span class="trk-t">12/16 上午</span><span class="tag d-mid">中性</span><span class="tag t-os">美国</span></div><h4>美国众议院否决国防授权法案的审议规则，对华芯片管制法案今年基本过不了</h4><ul><li>表决结果 212 比 216，法案里附带三项对华芯片出口管制条款。</li><li>新一届国会 1 月 3 日之后可能重新提出。</li></ul><p class="imp"><b>对 A 股：</b>美国立法层面短期不会加码，对中美关系偏正面；国产替代的紧迫性下降，对这个题材偏空。</p><p class="srcs">来源：<a href="https://finance.yahoo.com/markets/article/congress-looks-unlikely-to-pass-annual-defense-bill-this-year-leaving-chip-restrictions-and-other-business-provisions-in-limbo-231357923.html" target="_blank" rel="noopener">雅虎财经</a></p></article>
+  <article class="card trk-item"><div class="trk-h"><span class="trk-t">12/16 06:27</span><span class="tag d-up">利好</span><span class="tag t-cn">A股</span></div><h4>证监会：稳字当头，加力发挥“国家队”稳市作用</h4><ul><li>对 IPO、再融资、融资融券做逆周期调节，鼓励分红、回购、增持。</li><li>同一份通稿也提到强化交易监管、治理“小作文”。</li></ul><p class="imp"><b>对 A 股：</b>对指数是托底；对靠消息和谐音炒作的题材股是约束。</p><p class="srcs">来源：<a href="http://www.financeun.com/newsDetail/67378.shtml" target="_blank" rel="noopener">证监会通稿</a></p></article>
+  <article class="card trk-item"><div class="trk-h"><span class="trk-t">12/16 凌晨</span><span class="tag d-down">利空</span><span class="tag t-os">美国</span></div><h4>美股 12/15 大跌，美联储官员称 2027 年可能进一步收紧</h4><ul><li>道指跌 1.62%，纳指跌 0.87%，两者年内都已转跌；英伟达跌 3.56%。</li><li>市场预计美联储 1 月再加息的概率约八成。</li></ul><p class="imp"><b>对 A 股：</b>压制全球风险偏好。</p><p class="srcs">来源：<a href="https://finance.sina.com.cn/stock/cpbd/2026-12-16/doc-inkehqax9276225.shtml" target="_blank" rel="noopener">新浪财经</a></p></article>
+</div></section>
+
+<section id="trk-notes"><div class="wrap">
+  <h2>口径</h2>
+  <div class="callout">
+    <ul>
+      <li>更新节奏：重点事件出来后尽快更新；其余时间约每 1.5 小时查一次中美相关消息；交易日 9:20 前更新盘前指引。</li>
+      <li>“利好、利空”是对 A 股整体或所标方向的判断，不是对单只股票的买卖建议。</li>
+      <li>每条消息都附来源链接；只有单一来源的会写明。</li>
+      <li>这是对公开信息的整理和判断，不构成投资建议。</li>
+    </ul>
+  </div>
+</div></section>
+
+</div><!-- /重要消息追踪 -->
+<!--TRK:module:end-->
 
 </main>
 
@@ -2890,7 +2976,7 @@ $("mlFilters").addEventListener("click",function(ev){
 });
 
 /* ---------- 模块切换 ---------- */
-var TITLES={ad:"自动驾驶题材梳理：消息日历、产业链、国产与海外对比、分阶段操作表",ml:"全年主线（2026.12–2027.12）：分阶段的主线、判断逻辑、中军和强势标的",ht:"硬科技：2026 年复盘和 2027 年判断（存储、PCB、CPO、电子布、先进封装）",y26:"2026 年复盘：全年炒过的板块、判断逻辑、中军和强势标的"};
+var TITLES={trk:"重要消息追踪：中美、美国数据和讲话、盘前指引",ad:"自动驾驶题材梳理：消息日历、产业链、国产与海外对比、分阶段操作表",ml:"全年主线（2026.12–2027.12）：分阶段的主线、判断逻辑、中军和强势标的",ht:"硬科技：2026 年复盘和 2027 年判断（存储、PCB、CPO、电子布、先进封装）",y26:"2026 年复盘：全年炒过的板块、判断逻辑、中军和强势标的"};
 var cur="";
 function show(m){
   if(m===cur){return;}
