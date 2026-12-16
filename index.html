@@ -325,6 +325,7 @@ details.more .scroll{border-radius:8px}
   .heat th:first-child,.heat td:first-child{min-width:132px;white-space:normal;font-size:13px}
 }
 /*TRK:css*/
+#track{scroll-margin-top:64px}
 .trk-item{margin:0 0 12px}
 .trk-item .trk-h{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-bottom:4px}
 .trk-item .trk-t{font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink2);margin-right:4px}
@@ -345,6 +346,73 @@ details.more .scroll{border-radius:8px}
   .mod{flex:0 0 auto;padding:9px 12px}
   .trk-w{grid-template-columns:100px minmax(0,1fr)}
   .trk-w .wx{grid-column:1/-1}
+}
+
+.trk-tlbtn{display:flex;align-items:center;gap:10px;width:100%;box-sizing:border-box;margin:0 0 22px;padding:11px 14px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none}
+.trk-tlbtn:hover{border-color:var(--accent)}
+.trk-tlbtn svg{flex:0 0 auto;width:22px;height:22px;color:var(--accent)}
+.trk-tlbtn b{flex:0 0 auto;font-size:15.5px}
+.trk-tlbtn .tx{flex:1 1 auto;min-width:0;color:var(--ink2);font-size:14px}
+.trk-tlbtn .tx u{text-decoration:none;color:var(--up);font-weight:700}
+.trk-tlbtn .go{flex:0 0 auto;color:var(--accent);font-size:14px;white-space:nowrap}
+.trk-dlg{border:0;border-radius:14px;padding:0;width:min(860px,calc(100vw - 24px));max-width:none;max-height:calc(100vh - 32px);overflow:auto;color:var(--ink);background:var(--card);box-shadow:0 24px 70px rgba(0,0,0,.35)}
+.trk-dlg::backdrop{background:rgba(16,20,31,.55)}
+.trk-in{padding:18px 22px 16px}
+.trk-dh{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.trk-dh h3{margin:0;padding:0;font-size:19px;line-height:1.4;background:none;color:var(--ink)}
+.trk-x{flex:0 0 auto;border:0;background:var(--soft);color:var(--ink2);width:32px;height:32px;border-radius:50%;font-size:20px;line-height:32px;padding:0;cursor:pointer}
+.trk-sub{margin:4px 0 0;color:var(--ink3);font-size:13px;line-height:1.6}
+.trk-strip{position:relative;margin:36px 0 0}
+.trk-bar{display:flex;height:32px;border-radius:6px;overflow:hidden}
+.trk-bar .sg{flex:0 0 auto;display:flex;align-items:center;justify-content:center;box-sizing:border-box;font-size:13px;font-weight:700;background:var(--soft);color:var(--ink2);box-shadow:inset -2px 0 0 var(--card)}
+.trk-bar .sg:last-child{box-shadow:none}
+.trk-bar .sg-hi{background:var(--up);color:#fff}
+.trk-bar .sg-up{background:var(--up-bg);color:var(--up)}
+.trk-bar .sg-dn{background:var(--down);color:#fff}
+.trk-bar .sg-off,.trk-leg .lg-off{background:repeating-linear-gradient(135deg,var(--soft) 0 4px,#d9dde5 4px 8px);color:var(--ink3)}
+.trk-flag{position:absolute;bottom:100%;margin-bottom:6px;padding:2px 8px;border-radius:4px 4px 4px 0;background:var(--up);color:#fff;font-size:12.5px;font-weight:700;line-height:1.5;white-space:nowrap}
+.trk-flag::after{content:"";position:absolute;left:0;top:100%;width:2px;height:6px;background:var(--up)}
+.trk-today{display:none;position:absolute;top:-4px;bottom:-4px;width:2px;margin-left:-1px;background:var(--ink)}
+.trk-today::before{content:"";position:absolute;left:-3px;top:-5px;width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.trk-mon{position:relative;height:18px;margin:6px 0 0;font-size:11.5px;color:var(--ink3)}
+.trk-mon span{position:absolute;top:0;padding-left:4px;border-left:1px solid var(--ink3);line-height:14px;white-space:nowrap}
+.trk-leg{display:flex;flex-wrap:wrap;gap:2px 14px;margin:4px 0 10px;font-size:12px;color:var(--ink3)}
+.trk-leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.trk-leg .lg-up{background:var(--up)}
+.trk-leg .lg-dn{background:var(--down)}
+.trk-leg .lg-now{width:2px;border-radius:0;background:var(--ink);margin:0 8px 0 4px}
+.trk-rows{border-top:1px solid var(--line)}
+.trk-r{display:grid;grid-template-columns:22px 88px 104px 196px minmax(0,1fr);gap:2px 12px;align-items:center;padding:8px;border-bottom:1px solid var(--line);font-size:14px;line-height:1.5}
+.trk-r .rn{width:22px;height:22px;border-radius:50%;background:var(--soft);color:var(--ink2);font-size:12.5px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.trk-r .rd{font-variant-numeric:tabular-nums;color:var(--ink2);white-space:nowrap}
+.trk-r .rt{font-weight:700}
+.trk-r .dots{display:flex;gap:2px;margin:2px 0}
+.trk-r .dots i{display:block;width:10px;height:10px;border-radius:2px}
+.trk-r .dots .u{background:var(--up)}
+.trk-r .dots .d{background:var(--down)}
+.trk-r .rs{display:block;font-size:12.5px;color:var(--ink3);white-space:nowrap}
+.trk-r .rs b{color:var(--ink2)}
+.trk-r .rs .w2{display:none}
+.trk-r .rs .pu{color:var(--up)}
+.trk-r .rs .pd{color:var(--down)}
+.trk-r .off{display:inline-block;font-size:12px;line-height:20px;padding:0 8px;border-radius:4px;background:var(--soft);color:var(--ink2)}
+.trk-r .rx{color:var(--ink2)}
+.trk-r .ra{display:block;color:var(--up);font-weight:700}
+.trk-r.al{background:#fff5f3;box-shadow:inset 3px 0 0 var(--up)}
+.trk-r.now .rn{background:var(--ink);color:#fff}
+.trk-r.now .rt::after{content:"现在";margin-left:6px;padding:1px 5px;border-radius:3px;background:var(--ink);color:#fff;font-size:11px;font-weight:600;vertical-align:1px}
+.trk-foot{margin:10px 0 0;font-size:12.5px;color:var(--ink3);line-height:1.6}
+@media(max-width:720px){
+  .trk-in{padding:14px 14px 12px}
+  .trk-dh h3{font-size:17px}
+  .trk-tlbtn .go{display:none}
+  .trk-r{grid-template-columns:22px auto minmax(0,1fr);gap:3px 8px;padding:9px 6px}
+  .trk-r .rb,.trk-r .rx{grid-column:2/-1}
+  .trk-r .rb{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px}
+  .trk-r .dots{gap:1px}
+  .trk-r .dots i{width:8px;height:8px}
+  .trk-r .rs .w1{display:none}
+  .trk-r .rs .w2{display:inline}
 }
 /*TRK:css:end*/
 </style>
@@ -385,7 +453,7 @@ details.more .scroll{border-radius:8px}
   <div data-head="trk" hidden>
     <h1>重要消息追踪</h1>
     <p>中美元首会晤后续 · 美国数据和重要讲话 · 对 A 股的影响 · 盘前指引</p>
-    <div class="meta">最近更新：12/16 19:47（北京时间）　|　最新的消息排在最前面<br />这是对公开信息的整理和判断，不构成投资建议。</div>
+    <div class="meta">最近更新：12/16 20:01（北京时间）　|　最新的消息排在最前面<br />这是对公开信息的整理和判断，不构成投资建议。</div>
   </div>
 <!--TRK:head:end-->
 </div></header>
@@ -1567,6 +1635,7 @@ details.more .scroll{border-radius:8px}
 <div class="module" id="track" data-mod="trk" hidden>
 
 <section id="trk-guide" class="trk-g"><div class="wrap">
+  <button type="button" class="trk-tlbtn" onclick="document.getElementById('trk-tl').showModal()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path><path d="M12 13.5v3l2 1"></path></svg><b>时间指引</b><span class="tx">现在到 3 月底分 8 段 · <u>1 月 21 日开始卖出减仓</u></span><span class="go">点开看 ›</span></button>
   <h2>当前判断<small>更新于 12/16 19:42</small></h2>
   <div class="oneline">中美方向偏缓和：中方通稿写了芯片合作，王毅说休战延期符合双方利益，但<b>正式的延期公告和期限还没有</b>。美股盘前反弹。对 12/17 的 A 股，偏正面的是<b>光模块和出口链</b>，国产算力题材有分化。盘前指引会在 <b>12/17 9:20 前</b>更新。</div>
   <div class="grid kgrid"><div class="card k"><div class="n">中美</div><h4>延期的可能性大，但缺正式文件</h4><p>看 12/17 15:00 的商务部发布会和美方表态。白宫到现在没有发会谈纪要。</p></div><div class="card k"><div class="n">美国</div><h4>今晚看零售数据和贝森特</h4><p>21:30 公布 11 月零售销售；21:40 财政部长贝森特接受访谈，可能谈到休战延期和芯片。</p></div><div class="card k"><div class="n">A 股</div><h4>12/17 开盘前再定</h4><p>要结合隔夜美股收盘、特朗普 5:40 的讲话和集合竞价，9:20 前给出盘前指引。</p></div></div>
@@ -1604,6 +1673,31 @@ details.more .scroll{border-radius:8px}
   </div>
 </div></section>
 
+<dialog id="trk-tl" class="trk-dlg" aria-labelledby="trk-tl-h" onclick="if(event.target===this)this.close()"><div class="trk-in">
+  <div class="trk-dh"><h3 id="trk-tl-h">时间指引：现在到 3 月底分 8 段</h3><button type="button" class="trk-x" aria-label="关闭" onclick="this.closest('dialog').close()">×</button></div>
+  <p class="trk-sub">中证 1000 指数 2015 到 2026 年共 12 年的统计。每个小方块是一年，红色是上涨的年份，绿色是下跌的年份。</p>
+  <div class="trk-strip"><div class="trk-bar"><span class="sg sg-mid" style="width:17.925%" title="12/16–12/31 年底">1</span><span class="sg sg-mid" style="width:16.981%" title="1/4–1/21 跨年">2</span><span class="sg sg-dn" style="width:6.604%" title="1/22–1/28 最弱的一周">3</span><span class="sg sg-mid" style="width:6.604%" title="1/29–2/4 节前最后 5 天">4</span><span class="sg sg-off" style="width:9.434%" title="2/5–2/14 休市">5</span><span class="sg sg-hi" style="width:6.604%" title="2/15–2/19 节后第一周">6</span><span class="sg sg-up" style="width:10.377%" title="2/22–3/4 两会前">7</span><span class="sg sg-mid" style="width:25.472%" title="3/5–3/31 两会开幕后">8</span></div><span class="trk-flag" style="left:34.906%">1/21 开始卖出减仓</span><i class="trk-today" id="trk-today"></i></div>
+  <div class="trk-mon"><span style="left:0">12 月</span><span style="left:15.094%">1 月</span><span style="left:44.340%">2 月</span><span style="left:70.755%">3 月</span></div>
+  <div class="trk-leg"><span><i class="lg-up"></i>上涨的年份多</span><span><i class="lg-dn"></i>下跌的年份多</span><span><i class="lg-off"></i>休市</span><span><i class="lg-now"></i>今天</span></div>
+  <div class="trk-rows">
+  <div class="trk-r" data-a="2026-12-16" data-b="2027-01-03"><span class="rn">1</span><span class="rd">12/16–12/31</span><span class="rt">年底</span><span class="rb"><span class="dots" role="img" aria-label="12 年里 6 年上涨"><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i></span><span class="rs"><span class="w1">12 年里 </span><b>6</b><span class="w2">/12</span> 年上涨 · 中位<span class="w1">数</span> <b class="pd">−0.4%</b></span></span><span class="rx">历史上基本持平，小盘股涨跌各半。</span></div>
+  <div class="trk-r" data-a="2027-01-04" data-b="2027-01-21"><span class="rn">2</span><span class="rd">1/4–1/21</span><span class="rt">跨年</span><span class="rb"><span class="dots" role="img" aria-label="12 年里 5 年上涨"><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i></span><span class="rs"><span class="w1">12 年里 </span><b>5</b><span class="w2">/12</span> 年上涨 · 中位<span class="w1">数</span> <b class="pd">−1.1%</b></span></span><span class="rx">超跌反弹主要看这一段，但历史上最不稳定：最好 +10.4%，最差 −23.9%。1 月 10 日中美休战到期也在这里。</span></div>
+  <div class="trk-r al" data-a="2027-01-22" data-b="2027-01-28"><span class="rn">3</span><span class="rd">1/22–1/28</span><span class="rt">最弱的一周</span><span class="rb"><span class="dots" role="img" aria-label="12 年里 3 年上涨"><i class="u"></i><i class="u"></i><i class="u"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i></span><span class="rs"><span class="w1">12 年里 </span><b>3</b><span class="w2">/12</span> 年上涨 · 中位<span class="w1">数</span> <b class="pd">−3.0%</b></span></span><span class="rx">节前第 10 到第 6 个交易日。<span class="ra">1 月 21 日就要开始卖出减仓了</span></span></div>
+  <div class="trk-r" data-a="2027-01-29" data-b="2027-02-04"><span class="rn">4</span><span class="rd">1/29–2/4</span><span class="rt">节前最后 5 天</span><span class="rb"><span class="dots" role="img" aria-label="12 年里 7 年上涨"><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i></span><span class="rs"><span class="w1">12 年里 </span><b>7</b><span class="w2">/12</span> 年上涨 · 中位<span class="w1">数</span> <b class="pu">+1.5%</b></span></span><span class="rx">成交最少，多数年份企稳回升。</span></div>
+  <div class="trk-r" data-a="2027-02-05" data-b="2027-02-14"><span class="rn">5</span><span class="rd">2/5–2/14</span><span class="rt">休市</span><span class="rb"><span class="off">春节假期</span></span><span class="rx">预计 2 月 15 日开市。</span></div>
+  <div class="trk-r" data-a="2027-02-15" data-b="2027-02-21"><span class="rn">6</span><span class="rd">2/15–2/19</span><span class="rt">节后第一周</span><span class="rb"><span class="dots" role="img" aria-label="12 年里 11 年上涨"><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="d"></i></span><span class="rs"><span class="w1">12 年里 </span><b>11</b><span class="w2">/12</span> 年上涨 · 中位<span class="w1">数</span> <b class="pu">+3.5%</b></span></span><span class="rx">历史上胜率最高的一段。</span></div>
+  <div class="trk-r" data-a="2027-02-22" data-b="2027-03-04"><span class="rn">7</span><span class="rd">2/22–3/4</span><span class="rt">两会前</span><span class="rb"><span class="dots" role="img" aria-label="12 年里 9 年上涨"><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="d"></i><i class="d"></i><i class="d"></i></span><span class="rs"><span class="w1">12 年里 </span><b>9</b><span class="w2">/12</span> 年上涨 · 中位<span class="w1">数</span> <b class="pu">+1.5%</b></span></span><span class="rx">行情延续，但力度减弱。</span></div>
+  <div class="trk-r" data-a="2027-03-05" data-b="2027-03-31"><span class="rn">8</span><span class="rd">3/5–3/31</span><span class="rt">两会开幕后</span><span class="rb"><span class="dots" role="img" aria-label="12 年里 5 年上涨"><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i></span><span class="rs"><span class="w1">12 年里 </span><b>5</b><span class="w2">/12</span> 年上涨 · 中位<span class="w1">数</span> <b class="pd">−1.6%</b></span></span><span class="rx">胜率降到一半以下，是兑现的窗口，之后进入 4 月财报季。</span></div>
+  </div>
+  <p class="trk-foot">休市日期按国务院的放假安排推算，交易所的通知还没发。两会日期按近几年的惯例，还没有公布。样本只有 12 年，个股的波动比指数大得多。不构成投资建议。</p>
+</div></dialog>
+<script>(function(){var g=document.getElementById("trk-tl");if(!g)return;
+var n=new Date(Date.now()+288e5),t=Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate());
+function u(s){s=s.split("-");return Date.UTC(+s[0],s[1]-1,+s[2])}
+var a=u("2026-12-16"),b=u("2027-03-31")+864e5,m=document.getElementById("trk-today");
+if(m&&t>=a&&t<b){m.style.left=((t-a+432e5)/(b-a)*100).toFixed(2)+"%";m.style.display="block"}
+[].forEach.call(g.querySelectorAll(".trk-r"),function(r){if(t>=u(r.getAttribute("data-a"))&&t<=u(r.getAttribute("data-b")))r.classList.add("now")});
+})();</script>
 </div><!-- /重要消息追踪 -->
 <!--TRK:module:end-->
 
