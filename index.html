@@ -335,10 +335,11 @@ details.more .scroll{border-radius:8px}
 .trk-item .imp{margin:6px 0 4px;font-size:14.5px}
 .trk-item .srcs{font-size:12.5px;margin:4px 0 0}
 .trk-new{border-left:4px solid var(--up)}
-.trk-w{display:grid;grid-template-columns:118px 64px minmax(0,1fr);gap:2px 12px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline;font-size:14.5px}
-.trk-w:last-child{border-bottom:0}
-.trk-w .wt{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
-.trk-w .wn{display:block;font-size:13px;color:var(--ink3)}
+.trk-w,.trk-zz{display:grid;grid-template-columns:118px 72px minmax(0,1fr);gap:2px 12px;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline;font-size:14.5px}
+.trk-w:last-child,.trk-zz:last-child{border-bottom:0}
+.trk-w .wt,.trk-zz .wt{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.trk-w .wn,.trk-zz .wn{display:block;font-size:13px;color:var(--ink3)}
+.trk-empty{color:var(--ink3);margin:4px 0 0;font-size:14.5px}
 .trk-g h2 small,.trk-f h2 small{font-size:14px;font-weight:400;color:var(--ink3);margin-left:10px}
 .trk-day{margin:0 0 14px;border:1px solid var(--line);border-radius:12px;padding:0 14px 4px}
 .trk-day>summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:10px;padding:12px 2px;font-weight:700;font-size:16.5px;user-select:none}
@@ -353,8 +354,8 @@ details.more .scroll{border-radius:8px}
   .mods{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
   .mods::-webkit-scrollbar{display:none}
   .mod{flex:0 0 auto;padding:9px 12px}
-  .trk-w{grid-template-columns:100px minmax(0,1fr)}
-  .trk-w .wx{grid-column:1/-1}
+  .trk-w,.trk-zz{grid-template-columns:100px minmax(0,1fr)}
+  .trk-w .wx,.trk-zz .wx{grid-column:1/-1}
 }
 
 .trk-tlbtn{display:flex;align-items:center;gap:10px;width:100%;box-sizing:border-box;margin:0 0 22px;padding:11px 14px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none}
@@ -462,7 +463,7 @@ details.more .scroll{border-radius:8px}
   <div data-head="trk" hidden>
     <h1>重要消息追踪</h1>
     <p>中美元首会晤后续 · 美国数据和重要讲话 · 对 A 股的影响 · 盘前指引</p>
-    <div class="meta">最近更新：12/17 14:05（北京时间）　|　最新的消息排在最前面<br />这是对公开信息的整理和判断，不构成投资建议。</div>
+    <div class="meta">最近更新：12/17 14:15（北京时间）　|　最新的消息排在最前面<br />这是对公开信息的整理和判断，不构成投资建议。</div>
   </div>
 <!--TRK:head:end-->
 </div></header>
@@ -520,6 +521,7 @@ details.more .scroll{border-radius:8px}
     <a class="sw" href="#hardtech" data-go="ht">硬科技 →</a>
     <a href="#trk-guide">操作指引</a>
     <a href="#trk-watch">待跟踪事件</a>
+    <a href="#trk-zengzi">大曾子监测</a>
     <a href="#trk-feed">消息流</a>
     <a href="#trk-notes">口径</a>
   </div>
@@ -1657,6 +1659,12 @@ details.more .scroll{border-radius:8px}
   <div class="card"><div class="trk-w"><span class="wt">12/16 21:30</span><span><span class="tag d-mid">已出</span></span><span class="wx">美国 11 月零售销售<span class="wn">环比 0.0%，符合预期；扣除汽车和汽油后 +0.7%，强于预期的 +0.4%</span></span></div><div class="trk-w"><span class="wt">12/17 03:00</span><span><span class="tag d-mid">已出</span></span><span class="wx">美国财政部长贝森特讲话（迈阿密美洲商业论坛）<span class="wn">支持向中国出售低端 AI 芯片，没有提休战延期。原定 12/16 21:40 的另一场访谈没有查到内容</span></span></div><div class="trk-w"><span class="wt">12/16 22:30</span><span><span class="tag d-wait">待出</span></span><span class="wx">美国国务卿鲁比奥访谈（同一论坛）<span class="wn">原定 12/16 22:30，没有查到讲话内容，可能也改了时间</span></span></div><div class="trk-w"><span class="wt">12/17 05:40</span><span><span class="tag d-mid">已出</span></span><span class="wx">特朗普连线论坛<span class="wn">没有查到连线的内容。他另外接受了路透社电话采访，说非高端芯片乐意和中国合作，见消息流</span></span></div><div class="trk-w"><span class="wt">12/17 09:20</span><span><span class="tag d-mid">已出</span></span><span class="wx">A 股盘前指引<span class="wn">见页面最上面的“盘前指引”</span></span></div><div class="trk-w"><span class="wt">12/17 15:00</span><span><span class="tag d-wait">待出</span></span><span class="wx">商务部例行发布会<span class="wn">最可能给出休战延期的中方正式说法</span></span></div><div class="trk-w"><span class="wt">12/17 晚</span><span><span class="tag d-wait">待出</span></span><span class="wx">英国央行、欧洲央行议息<span class="wn">市场预计都加息</span></span></div><div class="trk-w"><span class="wt">12/17 22:00</span><span><span class="tag d-wait">待出</span></span><span class="wx">美国商务部长卢特尼克参议院作证<span class="wn">主题是出口管制和对华芯片许可</span></span></div><div class="trk-w"><span class="wt">12/18 05:00</span><span><span class="tag d-wait">待出</span></span><span class="wx">美光财报，05:30 电话会<span class="wn">关系到存储板块</span></span></div><div class="trk-w"><span class="wt">2027/1/10</span><span><span class="tag d-wait">待出</span></span><span class="wx">中美贸易休战到期</span></div></div>
 </div></section>
 
+<section id="trk-zengzi"><div class="wrap">
+  <h2>大曾子监测<small>更新于 12/17 14:15</small></h2>
+  <p class="lead">市场有人把他当负向指标：公开买入后个股常走弱，卖出后有人会观察次日。线索多在抖音视频评论区、同花顺等社区；公开检索往往只有二手转发，能核实的标「视频自述」，否则标「传闻」。没有新线索就空着。不是买卖建议。</p>
+  <div class="card"><div class="trk-zz"><span class="wt">12/17 09:23</span><span><span class="tag d-down">持有</span></span><span class="wx"><b>常山北明</b> 000158<span class="wn">评论区传闻 · 今早微博评论仍写「常山还在」。未看到视频自述。负向未解除。</span><p class="srcs">来源：<a href="https://www.sina.cn/news/detail/5369558657401723.html" target="_blank" rel="noopener">微博转发·吕布捉妖</a></p></span></div><div class="trk-zz"><span class="wt">12/16 12:57</span><span><span class="tag d-up">卖出</span></span><span class="wx"><b>长虹美菱</b> 000521<span class="wn">评论区传闻 · 称从美菱走了。按市场流传的做法，卖出后次日是观察窗口，窗口就是今天。未看到视频自述。</span><p class="srcs">来源：<a href="https://www.sina.cn/news/detail/5376735329912786.html" target="_blank" rel="noopener">微博·吕布捉妖 12/16</a></p></span></div><div class="trk-zz"><span class="wt">12/17 09:23</span><span><span class="tag d-wait">待定</span></span><span class="wx"><b>峨眉山A</b> 000888<span class="wn">评论区传闻 · 「疑似割了美菱去了峨眉山」，未核实，不当成已买入。</span><p class="srcs">来源：<a href="https://www.sina.cn/news/detail/5369558657401723.html" target="_blank" rel="noopener">微博转发·吕布捉妖</a></p></span></div></div>
+</div></section>
+
 <section id="trk-feed" class="trk-f"><div class="wrap">
   <h2>消息流<small>按日期分组，当天默认展开</small></h2>
   <details class="trk-day" open><summary>12月17日 <small>12 条</small></summary>
@@ -1699,6 +1707,7 @@ details.more .scroll{border-radius:8px}
       <li>更新节奏：1:00、5:00 消息快讯；交易日 9:20 盘前指引（保证开盘前更新）；11:00、12:50、14:00 盘中；15:30 盘后总结；21:00 盘后深度总结。非交易日只做消息快讯。重点事件出来后尽快补一条。</li>
       <li>“利好、利空”是对 A 股整体或所标方向的判断，不是对单只股票的买卖建议。</li>
       <li>每条消息都附来源链接；只有单一来源的会写明。</li>
+      <li>大曾子监测只记录公开检索到的买入/卖出线索；没有就空着。反向指标和卖出后次日溢价是市场流传的做法，不是稳定规律。</li>
       <li>这是对公开信息的整理和判断，不构成投资建议。</li>
     </ul>
   </div>
